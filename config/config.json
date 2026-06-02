@@ -1,0 +1,9 @@
+{
+  "url": "https://remitx-master.iremit.com.my/Agent",
+  "username": "rabi001",
+  "password": "Rabi@123",
+  "access_code": "22",
+  "browser": "chromium",
+  "headless": false,
+  "timeout": 30000
+}
