@@ -25,4 +25,4 @@ def test_transaction_report(page):
 
     report.view_transaction_report()
 
-    print("Transaction Report Opened Successfull
+    print("Transaction Report Opened Successfull")
